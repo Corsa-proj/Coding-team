@@ -1,0 +1,11 @@
+>mkdir dirName
+
+>>cd dirName
+
+>>git init
+
+>>git clone repoURL
+
+>> git config --global user.email "email"
+
+>> git config --global user.name "userNmae"
